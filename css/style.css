@@ -1,0 +1,244 @@
+* {
+  font-family: sans-serif;
+}
+
+/* ========== navbar ========== */
+nav .nav-icon {
+  background: linear-gradient(90deg, #7828fd, #5638f7);
+}
+
+nav .left-nav {
+  color: #7f22fe;
+}
+
+nav .right-nav img {
+  width: 40px;
+}
+
+nav .right-nav i {
+  transition: all 0.2s;
+}
+nav .right-nav .bg-hover:hover {
+  transition: 0.2s;
+}
+
+nav .right-nav .bg-hover:hover i {
+  color: #364153 !important;
+}
+
+nav .right-nav .bg-hover:hover {
+  background-color: #3641531e !important;
+  cursor: pointer;
+}
+
+/* ========== navbar ========== */
+
+/* ========== header ========== */
+
+header {
+  background-color: #f6f8fc;
+}
+header .main {
+  margin-inline: 120px;
+  padding: 32px;
+}
+
+header .star {
+  background: linear-gradient(120deg, #ffab00, #ff7500);
+}
+
+.fs-7 {
+  font-size: 12px;
+}
+.fs-8 {
+  font-size: 14px;
+}
+
+.w-fit {
+  width: fit-content;
+}
+
+header .left .search {
+  transition: 0.2s;
+}
+
+header .left .search:focus {
+  outline: none;
+  border: #7f22fe 1px solid !important;
+  box-shadow: 0 0 6px 0 #7f22fe;
+}
+
+header .left .search::placeholder {
+  color: #9cabc4;
+}
+
+.text-purple {
+  color: #7f22fe;
+}
+.bg-purple {
+  background-color: #7e22fe16;
+}
+.text-green {
+  color: #009966;
+}
+.bg-green {
+  background-color: #d0fae5;
+}
+.bg-green-hover {
+  background-color: #ecfdf5;
+  cursor: pointer;
+}
+.bg-green-hover:hover {
+  background-color: #d0fae5;
+}
+.bg-purple-hover i,
+.bg-green-hover,
+.bg-purple-hover,
+.star-edit,
+.star-edit i,
+.heart-edit,
+.heart-edit i,
+.pen-edit,
+.pen-edit i,
+.delete-edit,
+.delete-edit i {
+  transition: 0.2s;
+}
+
+.bg-purple-hover {
+  background-color: #f5f3ff;
+  cursor: pointer;
+}
+
+.bg-purple-hover:hover {
+  background-color: #7e22fe16;
+}
+
+.bg-purple-hover:hover i {
+  color: #ffb900;
+}
+.star-edit,
+.heart-edit,
+.pen-edit,
+.delete-edit {
+  padding-block: 4px;
+  padding-inline: 8px;
+  cursor: pointer;
+}
+.star-edit:hover,
+.heart-edit:hover {
+  background-color: #f3f4f6;
+}
+.star-edit:hover i {
+  color: gold !important;
+}
+
+.heart-edit:hover i {
+  color: #ff2056 !important;
+}
+.pen-edit:hover {
+  background-color: #eef2ff !important;
+}
+.pen-edit:hover i {
+  color: #4f39f6 !important;
+}
+.delete-edit:hover {
+  background-color: #fff1f2 !important;
+}
+.delete-edit:hover i {
+  color: #ec003f !important;
+}
+
+header .right .bottom {
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+header .right .top,
+.collector {
+  border-top-right-radius: 15px;
+  border-top-left-radius: 15px;
+}
+.right .bottom .green-edit,
+.right .bottom .green-edit i,
+.right .bottom .fav-edit,
+.right .bottom .danger-edit,
+.right .bottom .danger-edit i,
+.right .bottom .heart-edit {
+  transition: 0.2s;
+  cursor: pointer;
+}
+.right .bottom .fav-edit:hover {
+  background-color: #fff8ed !important;
+}
+.right .bottom .fav-edit:hover .green-edit {
+  background-color: #00bc7d !important;
+}
+.right .bottom .fav-edit:hover .green-edit i,
+.right .bottom .heart-edit:hover .danger-edit i {
+  color: white !important;
+}
+.right .bottom .heart-edit:hover {
+  background-color: #fff1f2 !important;
+}
+.right .bottom .heart-edit:hover .danger-edit {
+  background-color: #ff2056 !important;
+}
+
+.modal{
+  backdrop-filter: blur(4px);
+  background-color: rgba(2, 9, 79, 0.153);
+}
+
+.label-change{
+  cursor: pointer;
+}
+form .input-type{
+  padding-block: 12px;
+  padding-inline: 16px;
+transition: 0.2s;
+}
+ form  .input-type:focus{
+    outline: none;
+  border: #7f22fe 1px solid !important;
+  box-shadow: 0 0 6px 0 #7f22fe;
+ }
+ form .form-select{
+  transition: 0.2s;
+ }
+ form .form-select:focus{
+      outline: none;
+  border: #7f22fe 1px solid !important;
+  box-shadow: 0 0 6px 0 #7f22fe;
+ }
+ form textarea{
+  transition: 0.2s;
+  resize: none;
+ }
+ form textarea:focus{
+      outline: none;
+  border: #7f22fe 1px solid !important;
+  box-shadow: 0 0 6px 0 #7f22fe;
+ }
+ .form-check-input{
+
+   
+   border: black solid 1px !important;
+   box-shadow: none !important;
+   
+ }
+ .form-check-input:checked{
+  background-color: red;
+ }
+
+ .position-relative .star{
+  top: 0;
+  right: 0;
+ }
+ .position-relative .emer{
+  bottom: 0;
+  right: 0;
+  background-color: red;
+ }
+
+/* ========== header ========== */
